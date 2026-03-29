@@ -1,0 +1,22 @@
+{
+  "name": "project-blog",
+  "version": "1.0.0",
+  "description": "Blog cơ bản Node.js + MongoDB",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["nodejs", "blog", "mongodb"],
+  "author": "Nghia",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.3.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
