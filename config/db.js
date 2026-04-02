@@ -1,11 +1,12 @@
-const mongoose = require('mongoose');
+// config/db.js
+const mongoose = require("mongoose");
 
 const connectDB = async () => {
   try {
-    await mongoose.connect('mongodb://127.0.0.1:27017/blogDB');
-    console.log('✅ MongoDB connected');
+    await mongoose.connect("mongodb://127.0.0.1:27017/blogDB");
+    console.log("✅ Kết nối MongoDB thành công");
   } catch (error) {
-    console.error('❌ MongoDB error:', error.message);
+    console.error("❌ Lỗi MongoDB:", error);
     process.exit(1);
   }
 };
